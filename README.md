@@ -45,3 +45,4 @@ Yes — detects equipped weapon and applies correct pattern.
 ## License
 
 MIT
+ 
